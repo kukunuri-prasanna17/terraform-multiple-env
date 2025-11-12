@@ -1,6 +1,6 @@
 
- bucket = "remote-state-sana-prod"
- key = "tfvars-multi-env-demo"
- region = "us-east-1"
- use_lockfile = true
- encrypt = true
+#  bucket = "remote-state-sana-prod"
+#  key = "tfvars-multi-env-demo"
+#  region = "us-east-1"
+#  use_lockfile = true
+#  encrypt = true
